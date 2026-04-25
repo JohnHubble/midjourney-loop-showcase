@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://johnhubble.github.io/midjourney-loop-showcase/sitemap.xml
