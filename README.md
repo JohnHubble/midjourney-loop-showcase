@@ -1,6 +1,6 @@
-# Midjourney Loop Showcase
+# Looped Video Showcase
 
-A static living portfolio for fourteen low-motion Midjourney video loops exported from the April 24-25, 2026 liked-video set.
+A static living portfolio for fourteen low-motion looped videos exported from the April 24-25, 2026 liked-video set.
 
 The site frames the loops as practical design material for:
 

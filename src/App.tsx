@@ -53,7 +53,7 @@ const caseStudies = [
 function App() {
   return (
     <main>
-      <section className="hero-section" aria-label="Midjourney Loop Showcase">
+      <section className="hero-section" aria-label="Looped Video Showcase">
         <SmartVideo
           className="hero-video"
           src={sourceFor(featuredVideo)}
@@ -73,8 +73,8 @@ function App() {
           </nav>
         </header>
         <div className="hero-content" id="top">
-          <p className="kicker">Midjourney liked videos / April 24-25, 2026</p>
-          <h1>Midjourney Loop Showcase</h1>
+          <p className="kicker">Looped video studies / April 24-25, 2026</p>
+          <h1>Looped Video Showcase</h1>
           <p className="hero-copy">
             Fourteen quiet motion studies for cinematic web design, ambient product surfaces, and short-form
             visual identity.
@@ -90,7 +90,7 @@ function App() {
 
       <section className="intro-band" aria-label="Project summary">
         <p>
-          The set is built from low-motion Midjourney loops: locked compositions, one dominant motion source,
+          The set is built from low-motion video loops: locked compositions, one dominant motion source,
           and enough atmosphere to carry a page without stealing attention from the message.
         </p>
         <dl>
@@ -186,7 +186,7 @@ function App() {
           <h2>Published as a static GitHub Pages portfolio.</h2>
         </div>
         <p>
-          Built from local Midjourney liked-video exports only. The repository ships the React site, the MP4
+          Built from local looped-video exports only. The repository ships the React site, the MP4
           loops, generated poster frames, and a Pages workflow that publishes the static build.
         </p>
         <a href="https://github.com/JohnHubble/midjourney-loop-showcase">Open the GitHub repository</a>
