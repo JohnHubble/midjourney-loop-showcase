@@ -2,9 +2,9 @@
 
 > A static portfolio of fourteen quiet looped video studies for cinematic web design, ambient interface surfaces, editorial texture, and motion identity.
 
-Canonical URL: https://johnhubble.github.io/midjourney-loop-showcase/
-Repository: https://github.com/JohnHubble/midjourney-loop-showcase
-Machine-readable index: https://johnhubble.github.io/midjourney-loop-showcase/video-index.json
+Canonical URL: https://johnhubble.github.io/loop-showcase/
+Repository: https://github.com/JohnHubble/loop-showcase
+Machine-readable index: https://johnhubble.github.io/loop-showcase/video-index.json
 
 ## What This Page Is
 

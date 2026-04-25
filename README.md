@@ -28,7 +28,7 @@ npm run preview
 The Vite base path is configured for GitHub Project Pages:
 
 ```text
-https://johnhubble.github.io/midjourney-loop-showcase/
+https://johnhubble.github.io/loop-showcase/
 ```
 
 GitHub Actions publishes the `dist/` build through GitHub Pages.

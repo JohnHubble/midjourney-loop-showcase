@@ -189,7 +189,7 @@ function App() {
           Built from local looped-video exports only. The repository ships the React site, the MP4
           loops, generated poster frames, and a Pages workflow that publishes the static build.
         </p>
-        <a href="https://github.com/JohnHubble/midjourney-loop-showcase">Open the GitHub repository</a>
+        <a href="https://github.com/JohnHubble/loop-showcase">Open the GitHub repository</a>
       </section>
     </main>
   )
